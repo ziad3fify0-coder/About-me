@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Ziad Mohamed Lotfy | Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0d0d0d;
+      color: #e0e0e0;
+      overflow-x: hidden;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("23611.jpg") center/cover no-repeat;
+      filter: blur(6px) brightness(0.5);
+      z-index: -1;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .hero-content p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #bdbdbd;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      padding: 80px 10%;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    p {
+      line-height: 1.8;
+      color: #cfcfcf;
+      max-width: 900px;
+    }
+
+    /* ===== Skills ===== */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .skill-box {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #2a2a2a;
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+      border-color: #555;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #0a0a0a;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Ziad Mohamed Lotfy</h1>
+      <p>Full-Stack Developer | Python & JavaScript</p>
+      <p>مبرمج • طالب • فريلانسر</p>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <p>
+      أنا زياد محمد لطفي، 16 سنة، طالب ومبرمج فريلانسر.
+      بشتغل في الفرونت إند والباك إند باستخدام JavaScript و Python،
+      وبطوّر نفسي بالتعلم الذاتي المستمر.
+      هدفي إني أبني حلول حقيقية مش مجرد كود.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-box">HTML5</div>
+      <div class="skill-box">CSS3</div>
+      <div class="skill-box">JavaScript</div>
+      <div class="skill-box">Python</div>
+      <div class="skill-box">Frontend Development</div>
+      <div class="skill-box">Backend Logic</div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section>
+    <h2>Experience</h2>
+    <p>
+      اشتغلت على مشاريع فريلانسر متعددة،
+      مش بعرضها حاليًا،
+      لكن كل تجربة زودت خبرتي وقوت طريقة تفكيري البرمجية.
+    </p>
+  </section>
+
+  <!-- Vision -->
+  <section>
+    <h2>Vision</h2>
+    <p>
+      هدفي إني أكون مبرمج كبير،
+      ببني سيستمات قوية،
+      وبسيب بصمة حقيقية في عالم البرمجة.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Ziad Mohamed Lotfy — Built with Code & Passion
+  </footer>
+
+  <!-- Scroll Animation JS -->
+  <script>
+    const sections = document.querySelectorAll("section");
+
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) {
+          sec.classList.add("show");
+        }
+      });
+    };
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+
+</body>
+</html>
